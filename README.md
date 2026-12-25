@@ -1,6 +1,9 @@
 
 # Zomato Data Analysis Project
 
+<img width="1365" height="766" alt="Screenshot 2026-12-25 201458" src="https://github.com/user-attachments/assets/87e6f4c4-6968-46ee-b971-cff4bd79ea1d" />
+
+
 Exploratory Data Analysis (EDA) using Python on a supplied Zomato restaurant dataset (`zomato data.csv`)[cite: 10, 11].
 
 ## Project Overview
